@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Conversor de Moedas</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="src/css/reset.css">
+  <link rel="stylesheet" href="src/css/style.css">
+  <link rel="stylesheet" href="src/css/responsivo.css">
+</head>
+
+<body>
+
+  <div class="container">
+    <h1>💱 Conversor de Moedas</h1>
+
+    <p id="resultado">Carregando cotação...</p>
+
+    <select id="tipo">
+      <option value="real">Real → Dólar</option>
+      <option value="dolar">Dólar → Real</option>
+    </select>
+
+    <input type="number" id="valor" placeholder="Digite o valor">
+
+    <button onclick="converter()">Converter</button>
+    <button class="dark" onclick="toggleDark()">🌙 Modo escuro</button>
+
+    <p>Feito por <a href="https://github.com/Alves-11953001521" target="_blank">Alves-11953001521</a></p>
+  </div>
+
+  <!-- JS -->
+  <script src="src/js/script.js"></script>
+</body>
+
+</html>

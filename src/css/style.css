@@ -1,0 +1,122 @@
+:root {
+  --bg: #f0f0f0;
+  --card: #ffffff;
+  --text: #000000;
+  --primary: #1d2671;
+  --hover: #c33764;
+}
+
+body.dark {
+  --bg: #121212;
+  --card: #1e1e1e;
+  --text: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+
+  /* ESSENCIAL para teclado não quebrar layout */
+  min-height: 100dvh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 15px;
+}
+
+.container {
+  width: 100%;
+  max-width: 500px;
+
+  background: var(--card);
+  padding: 25px;
+  border-radius: 16px;
+
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0,0,0,.3);
+}
+
+h1 {
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+#resultado {
+  margin-bottom: 15px;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+select,
+input,
+button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+input {
+  outline: none;
+}
+
+input:focus {
+  border-color: var(--primary);
+}
+
+button {
+  border: none;
+  cursor: pointer;
+  background: var(--primary);
+  color: #fff;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: var(--hover);
+}
+
+button.dark {
+  background: #333;
+}
+
+button.dark:hover {
+  background: #555;
+}
+
+/* Melhor experiência quando teclado abre */
+@media (max-height: 500px) {
+  body {
+    align-items: flex-start;
+    padding-top: 20px;
+  }
+}
+
+/* Mobile menor */
+@media (max-width: 400px) {
+  h1 {
+    font-size: 18px;
+  }
+
+  select,
+  input,
+  button {
+    font-size: 15px;
+    padding: 10px;
+  }
+}
